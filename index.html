@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src https://*.supabase.co; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Futsal Raincy – ma page</title>
+<style>
+:root{--c1:#12305c;--c2:#f2b705}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:17px/1.45 system-ui,sans-serif;background:#f3f5f8;color:#1a2230}
+header{background:var(--c1);color:#fff;padding:18px 16px;border-bottom:5px solid var(--c2)}
+header.clair{color:#111}
+h1{font-size:23px;margin:0}header p{margin:2px 0 0;opacity:.9}
+main{max-width:640px;margin:auto;padding:14px}
+.e{background:#fff;border:1px solid #dce1e8;border-radius:12px;padding:14px;margin-bottom:12px}
+.e.conv{border:2px solid var(--c2)}
+.e h2{font-size:18px;margin:0 0 2px}.e p{margin:2px 0}
+.c{background:#fff4d9;border-radius:8px;padding:8px 10px;margin:8px 0!important;font-weight:600}
+.r{display:flex;gap:10px;margin-top:10px}
+button{flex:1;min-height:48px;font:600 17px system-ui,sans-serif;border-radius:10px;border:1px solid #b9c2cf;background:#fff;color:#1a2230}
+button.oui{background:#1b7a3d;border-color:#1b7a3d;color:#fff}button.non{background:#a32020;border-color:#a32020;color:#fff}
+button:disabled{opacity:.6}
+small,#pied{color:#5b6676;font-size:14.5px}
+#enfants{display:flex;gap:8px;margin-bottom:12px}#enfants button.on{background:var(--c1);color:#fff}
+#msg{padding:12px 0}
+</style>
+</head>
+<body>
+<header><h1 id="nom">Futsal Raincy</h1><p id="club"></p></header>
+<main><div id="enfants" hidden></div><div id="msg" role="status">Chargement…</div><div id="liste"></div><p id="pied" hidden></p></main>
+<script src="config.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
