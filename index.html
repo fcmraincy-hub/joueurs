@@ -26,11 +26,20 @@ button:disabled{opacity:.6}
 small,#pied{color:#5b6676;font-size:14.5px}
 #enfants{display:flex;gap:8px;margin-bottom:12px}#enfants button.on{background:var(--c1);color:#fff}
 #msg{padding:12px 0}
+details{margin:22px 0;color:#5b6676;font-size:14.5px}summary{cursor:pointer;padding:8px 0}a{color:inherit}
 </style>
 </head>
 <body>
 <header><h1 id="nom">Futsal Raincy</h1><p id="club"></p></header>
-<main><div id="enfants" hidden></div><div id="msg" role="status">Chargement…</div><div id="liste"></div><p id="pied" hidden></p></main>
+<main><div id="enfants" hidden></div><div id="msg" role="status">Chargement…</div><div id="liste"></div><p id="pied" hidden></p>
+<details><summary>Vie privée et mentions légales</summary>
+<p><b>Qui :</b> Futsal Club Municipal du Raincy, club en cours de création. Contact : <a href="mailto:fcmraincy@gmail.com">fcmraincy@gmail.com</a>.</p>
+<p><b>Quoi :</b> cette page montre au joueur, ou à son parent, son prénom, l’initiale de son nom, le calendrier, ses convocations et ses réponses. Elle sert seulement à organiser les entraînements et les matchs.</p>
+<p><b>Qui voit :</b> la personne qui a le lien personnel et les dirigeants du club. Ne partage pas ce lien. Pas de publicité, pas de mesure d’audience. Le lien est gardé dans ce navigateur pour rouvrir la page.</p>
+<p><b>Combien de temps :</b> les rendez-vous passés disparaissent de la base à la mise à jour suivante, et la page est effacée quand le joueur quitte le club.</p>
+<p><b>Tes droits :</b> consulter, corriger, faire effacer tes données ou t’opposer à leur usage en écrivant au club. Réponse sous un mois. En cas de désaccord : <a href="https://www.cnil.fr">cnil.fr</a>.</p>
+<p><b>Hébergeurs :</b> GitHub (États-Unis) pour la page : il enregistre l’adresse IP des visiteurs pour la sécurité. Supabase pour les données, dans une base située à Paris.</p>
+</details></main>
 <script src="config.js"></script>
 <script src="page.js"></script>
 </body>
