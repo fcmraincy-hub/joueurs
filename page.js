@@ -54,14 +54,14 @@ async function charger() {
   $('#liste').replaceChildren(); $('#pied').hidden = true;
   if (!d) {
     memoire = memoire.filter(x => x.code !== c); garder(); onglets();
-    $('#nom').textContent = 'Futsal Raincy'; $('#club').textContent = '';
+    $('#nom').textContent = 'Académie Futsal du Raincy'; $('#club').textContent = '';
     $('#msg').textContent = 'Ce lien ne marche plus. Demande le nouveau au club.'; return;
   }
   const p = d.contenu, connu = memoire.find(x => x.code === c);
   if (connu) connu.nom = p.nom; else { memoire = memoire.filter(x => x.nom !== p.nom); memoire.push({code:c, nom:p.nom}); }
   memoire.sort((a, b) => (b.code === c) - (a.code === c)); garder(); onglets();
   for (const k of ['c1', 'c2']) if (/^#[0-9a-f]{6}$/i.test(p[k])) document.documentElement.style.setProperty('--' + k, p[k]);
-  const n = parseInt((/^#[0-9a-f]{6}$/i.test(p.c1) ? p.c1 : '#12305c').slice(1), 16);
+  const n = parseInt((/^#[0-9a-f]{6}$/i.test(p.c1) ? p.c1 : '#01360c').slice(1), 16);
   $('header').className = ((n >> 16) * 299 + (n >> 8 & 255) * 587 + (n & 255) * 114) / 1000 > 150 ? 'clair' : '';
   $('#nom').textContent = p.nom; $('#club').textContent = p.club; $('#msg').textContent = '';
   const auj = aujourdhui(), evts = p.evts.filter(e => e.date >= auj);
@@ -82,7 +82,7 @@ function demarrer() {
   code = FORME.test(h) ? h : memoire[0]?.code || '';
   if (!CONFIG.url) { $('#msg').textContent = 'La page n’est pas encore en service.'; return; }
   if (!code) { $('#msg').textContent = 'Ouvre le lien personnel que le club t’a envoyé.'; return; }
-  if (affiche !== code) { $('#liste').replaceChildren(); $('#pied').hidden = true; $('#nom').textContent = memoire.find(x => x.code === code)?.nom || 'Futsal Raincy'; affiche = code; onglets(); }
+  if (affiche !== code) { $('#liste').replaceChildren(); $('#pied').hidden = true; $('#nom').textContent = memoire.find(x => x.code === code)?.nom || 'Académie Futsal du Raincy'; affiche = code; onglets(); }
   $('#msg').textContent = 'Chargement…'; charger();
 }
 addEventListener('hashchange', demarrer);
